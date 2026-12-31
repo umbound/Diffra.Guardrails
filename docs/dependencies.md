@@ -130,7 +130,7 @@ The repository's [`.pre-commit-hooks.yaml`](../.pre-commit-hooks.yaml) offers th
 
 ```yaml
 repos:
-  - repo: https://github.com/rtkelly-labs/Diffra.Guardrails
+  - repo: https://github.com/umbound/Diffra.Guardrails
     rev: <full commit SHA>
     hooks:
       - id: diffra-guardrails-deps

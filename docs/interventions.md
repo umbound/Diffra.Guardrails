@@ -100,7 +100,7 @@ after the hook in the same repository.
 
 ### What it does by default
 
-A composite action, `rtkelly-labs/Diffra.Guardrails/action`, pinned by commit SHA. It is a set of
+A composite action, `umbound/Diffra.Guardrails/action`, pinned by commit SHA. It is a set of
 steps added to jobs a repository already runs, not a job of its own, because a fresh runner and a
 toolchain install would cost more minutes than the check.
 
@@ -132,7 +132,7 @@ toolchain install would cost more minutes than the check.
   `diffra eval` run in place. Elsewhere, a small follow-on job runs them only when the payload's
   digest differs from the baseline's, so most pull requests spend nothing on it.
 - **PR comment, optional and off by default.** When enabled, it posts the summary as one sticky
-  comment using the `sticky-comment` action from `rtkelly-labs/github-actions`. It needs
+  comment using the `sticky-comment` action from `umbound/github-actions`. It needs
   `pull-requests: write` and is skipped on pull requests from forks.
 - **Modes.** `mode: report` writes everything and never fails; `mode: gate` fails on gated
   findings. A repository starts in `report`.
@@ -140,7 +140,7 @@ toolchain install would cost more minutes than the check.
 Code scanning (SARIF upload) is deliberately not used: on private repositories it requires a paid
 GitHub Advanced Security licence, and annotations plus the summary give the same information.
 
-**Where the action lives: here.** The shared `rtkelly-labs/github-actions` repository is
+**Where the action lives: here.** The shared `umbound/github-actions` repository is
 pure Python with zero runtime dependencies, and its README states that it has no Diffra dependency,
 with a future Diffra adapter consuming its evidence from outside. A Guardrails action needs
 language toolchains and the Diffra CLI, so putting it there would break that repository's contract.
