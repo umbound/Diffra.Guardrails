@@ -5,7 +5,7 @@ Constraints that steer people and AI agents toward well-structured tests, emitte
 A test written within the rules is short, has one purpose and explains itself when it fails: it is
 marked Arrange/Act/Assert (or Given/When/Then), it does one thing, it checks one thing, and its
 assertion says why it matters. Each language's checker reports findings an agent can act on, and
-counts them as [Diffra](https://github.com/rtkelly-labs/Diffra) evidence so test quality cannot
+counts them as [Diffra](https://github.com/umbound/Diffra) evidence so test quality cannot
 quietly get worse.
 
 Status: design. The banned dependency check is the only part built so far.
